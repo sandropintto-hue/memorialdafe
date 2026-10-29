@@ -1,0 +1,417 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memorial da Fé | Central de Playbacks Sacros & Recursos</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            300: '#f6e05e',
+                            400: '#ecc94b',
+                            500: '#d4af37',
+                            600: '#b78727',
+                            700: '#8c6517'
+                        },
+                        dark: {
+                            950: '#05070a',
+                            900: '#0a0e17',
+                            800: '#111726',
+                            700: '#1a233a',
+                            600: '#263353'
+                        }
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #fff5c0 0%, #d4af37 50%, #aa7c11 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-border-glow {
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-dark-950 text-gray-100 font-sans antialiased selection:bg-gold-500 selection:text-black">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-gold-700 via-gold-500 to-gold-700 text-dark-950 text-xs sm:text-sm font-bold py-2.5 text-center px-4 tracking-wide shadow-md">
+        <i class="fa-solid fa-church mr-2"></i> Playbacks e Recursos Sacros para Igrejas e Cantores — Sem Anúncios, Sem Vinhetas e no Tom Certo!
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="border-b border-dark-700 bg-dark-900/90 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-full border-2 border-gold-500 flex items-center justify-center bg-dark-950 shadow-inner">
+                    <i class="fa-solid fa-cross text-gold-500 text-base"></i>
+                </div>
+                <div>
+                    <h1 class="font-cinzel font-bold text-lg sm:text-xl tracking-wider gold-gradient-text leading-tight">MEMORIAL DA FÉ</h1>
+                    <p class="text-[11px] uppercase tracking-wider text-gray-400 font-semibold">Acervo Sacro & Playbacks Oficiais</p>
+                </div>
+            </div>
+            <nav class="hidden sm:flex items-center space-x-6 text-sm font-semibold text-gray-300">
+                <a href="#playbacks" class="hover:text-gold-400 transition">Ouvir e Escolher Tom</a>
+                <a href="#como-funciona" class="hover:text-gold-400 transition">Como Usar</a>
+                <a href="#ebook" class="hover:text-gold-400 transition">Livro dos Hinos</a>
+            </nav>
+            <a href="#playbacks" class="bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-dark-950 font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shadow-lg flex items-center gap-2">
+                <i class="fa-solid fa-music"></i> <span>Escolher Tom</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-12 sm:py-16 overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/40 text-gold-400 text-xs sm:text-sm font-semibold mb-5">
+                <i class="fa-solid fa-headphones"></i> Arquivo de Áudio Completo (WAV Estúdio + MP3 para Celular)
+            </div>
+            <h2 class="font-cinzel text-3xl sm:text-5xl font-bold tracking-tight text-white mb-5 leading-tight">
+                Cante na sua Igreja no <span class="gold-gradient-text">Tom Confortável</span> da Sua Voz
+            </h2>
+            <p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto mb-8 font-normal leading-relaxed">
+                Chega de cantar hinos em tons que forçam e machucam a garganta, ou de passar aperto no culto com anúncios do YouTube tocando na caixa de som. Baixe o instrumental puro de estúdio no tom exato da sua afinação.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-gray-300">
+                <div class="flex items-center gap-2 bg-dark-800/80 px-4 py-2 rounded-full border border-dark-700">
+                    <i class="fa-solid fa-circle-check text-green-400 text-base"></i> Volume Forte e Nítido
+                </div>
+                <div class="flex items-center gap-2 bg-dark-800/80 px-4 py-2 rounded-full border border-dark-700">
+                    <i class="fa-solid fa-sliders text-gold-400 text-base"></i> Tons para Homens e Mulheres
+                </div>
+                <div class="flex items-center gap-2 bg-dark-800/80 px-4 py-2 rounded-full border border-dark-700">
+                    <i class="fa-solid fa-bolt text-yellow-400 text-base"></i> Liberação Imediata no Pix
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Audio & Pitch Selector Section -->
+    <section id="playbacks" class="py-10 sm:py-14 bg-dark-900 border-y border-dark-700">
+        <div class="max-w-4xl mx-auto px-4">
+            
+            <div class="text-center mb-8">
+                <span class="text-gold-400 font-cinzel text-xs sm:text-sm uppercase tracking-widest font-bold">Demonstrador de Áudio</span>
+                <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white mt-1">Ouça e Escolha a Altura Ideal</h3>
+                <p class="text-gray-300 text-sm sm:text-base mt-2 max-w-lg mx-auto">Aperte o botão de Play e alterne entre os botões para ouvir a prévia real em cada altura de voz.</p>
+            </div>
+
+            <!-- Main Product Card -->
+            <div class="bg-dark-950 rounded-2xl gold-border-glow p-5 sm:p-8 max-w-2xl mx-auto relative overflow-hidden shadow-2xl">
+                
+                <!-- Digital Delivery Notice -->
+                <div class="bg-emerald-950/60 border border-emerald-500/40 rounded-xl p-3 mb-6 text-center">
+                    <p class="text-emerald-300 text-xs sm:text-sm font-semibold flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-cloud-arrow-down text-emerald-400 text-base"></i>
+                        <span><strong>Envio 100% Digital e Imediato:</strong> Você recebe os arquivos na hora por e-mail e baixa no celular ou pendrive. Sem frete e sem espera de correios.</span>
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center gap-5 border-b border-dark-700 pb-6 mb-6">
+                    <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl bg-dark-800 border-2 border-gold-500/50 overflow-hidden flex-shrink-0 relative group shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=300&q=80" alt="Capa Jesus Nazareno" class="w-full h-full object-cover opacity-80">
+                        <div class="absolute inset-0 bg-dark-950/40 flex items-center justify-center">
+                            <i class="fa-solid fa-cross text-gold-400 text-2xl"></i>
+                        </div>
+                    </div>
+                    <div class="text-center sm:text-left flex-1">
+                        <span class="bg-gold-500/20 text-gold-300 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider border border-gold-500/30 inline-block">Hino Mais Amado do Canal</span>
+                        <h4 class="font-cinzel text-xl sm:text-2xl font-bold text-white mt-2">Jesus Nazareno</h4>
+                        <p class="text-gray-300 text-xs sm:text-sm mt-1">Instrumental completo e solene de época • Sem voz guia • Pronto para cantar</p>
+                        <div class="flex items-center justify-center sm:justify-start gap-3 mt-2 text-xs text-gray-400 font-medium">
+                            <span><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 6m 25s</span>
+                            <span>•</span>
+                            <span><i class="fa-solid fa-file-audio text-gold-500 mr-1"></i> WAV + MP3 320kbps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pitch Selector Tabs -->
+                <div class="mb-6">
+                    <label class="block text-xs sm:text-sm font-bold uppercase tracking-wider text-gray-200 mb-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                        <span>1. Toque para testar e escolher a altura da voz:</span>
+                        <span id="selected-key-tag" class="text-gold-400 font-semibold text-xs">Tom Original (Voz Feminina Aguda)</span>
+                    </label>
+
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <button type="button" onclick="setTone('minus2', '2 Tons Abaixo (Barítono / Voz Masculina Grave)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-900 hover:border-gold-500/70 transition">
+                            <div class="text-sm font-bold text-white flex items-center justify-between">
+                                <span>- 2 Tons</span>
+                                <i class="fa-solid fa-mars text-blue-400 text-base"></i>
+                            </div>
+                            <p class="text-xs text-gray-400 mt-1 font-medium">Homens / Voz Grave</p>
+                        </button>
+
+                        <button type="button" onclick="setTone('minus1', '1 Tom Abaixo (Tenor / Voz Média)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-900 hover:border-gold-500/70 transition">
+                            <div class="text-sm font-bold text-white flex items-center justify-between">
+                                <span>- 1 Tom</span>
+                                <i class="fa-solid fa-user text-purple-400 text-base"></i>
+                            </div>
+                            <p class="text-xs text-gray-400 mt-1 font-medium">Tenor / Mulher Média</p>
+                        </button>
+
+                        <button type="button" onclick="setTone('original', 'Tom Original Oficial (Soprano / Voz Feminina Aguda)', 'R$ 9,90')" class="tone-btn active-tone text-left p-3.5 rounded-xl border-2 border-gold-500 bg-dark-800 transition">
+                            <div class="text-sm font-bold text-gold-400 flex items-center justify-between">
+                                <span>Original</span>
+                                <i class="fa-solid fa-venus text-pink-400 text-base"></i>
+                            </div>
+                            <p class="text-xs text-gray-300 mt-1 font-medium">Soprano / Agudo</p>
+                        </button>
+
+                        <button type="button" onclick="setTone('plus1', '1 Tom Acima (Soprano Muito Alto)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-900 hover:border-gold-500/70 transition">
+                            <div class="text-sm font-bold text-white flex items-center justify-between">
+                                <span>+ 1 Tom</span>
+                                <i class="fa-solid fa-bolt text-yellow-400 text-base"></i>
+                            </div>
+                            <p class="text-xs text-gray-400 mt-1 font-medium">Soprano Bem Agudo</p>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Real Audio Player Bar -->
+                <div class="bg-dark-900 rounded-xl p-4 border border-dark-700 mb-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="flex items-center gap-3.5 w-full sm:w-auto">
+                        <button id="play-btn" type="button" onclick="togglePlay()" class="w-14 h-14 rounded-full bg-gold-500 hover:bg-gold-400 text-dark-950 flex items-center justify-center text-xl font-bold transition shadow-lg flex-shrink-0 cursor-pointer">
+                            <i id="play-icon" class="fa-solid fa-play ml-1"></i>
+                        </button>
+                        <div>
+                            <p class="text-sm font-bold text-white" id="player-title">Ouvir Demonstração Real (30s)</p>
+                            <p class="text-xs text-gold-400 font-medium" id="player-tone-desc">Reproduzindo: Tom Original</p>
+                            <span id="player-status" class="text-[11px] text-gray-400 block mt-0.5">Clique para iniciar a reprodução</span>
+                        </div>
+                    </div>
+                    <div class="text-right w-full sm:w-auto flex sm:flex-col items-center sm:items-end justify-between border-t sm:border-t-0 pt-2 sm:pt-0 border-dark-700">
+                        <span class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Valor Acessível:</span>
+                        <div class="text-2xl sm:text-3xl font-black text-white font-cinzel text-gold-400">
+                            R$ 9,90
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hidden HTML5 Audio Element for Real Playback -->
+                <audio id="demo-audio-player" preload="none" src="demo_audio/demo_original.mp3"></audio>
+
+                <!-- CTA Button (Kiwify Checkout Link) -->
+                <div class="space-y-3">
+                    <a id="kiwify-checkout-btn" href="https://pay.kiwify.com.br/rItelcl" target="_blank" rel="noopener" class="w-full bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-500 hover:to-emerald-500 text-white font-bold py-4 px-4 rounded-xl text-center block text-sm sm:text-base transition shadow-lg shadow-green-950/50 uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-lock text-sm"></i>
+                        <span id="buy-btn-text">Comprar no Tom Escolhido — R$ 9,90 no Pix</span>
+                    </a>
+                    <p class="text-xs text-center text-gray-400 leading-normal">
+                        <i class="fa-solid fa-shield-halved text-green-400 mr-1"></i> Pagamento Seguro processado via Kiwify no Pix ou Cartão. Arquivos liberados na mesma hora no seu e-mail.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Upsell Combo Banner (All 4 Keys) -->
+            <div class="mt-8 max-w-2xl mx-auto bg-gradient-to-r from-dark-900 via-dark-800 to-dark-900 border-2 border-gold-500/50 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-5 shadow-xl">
+                <div class="flex items-center gap-4 text-center sm:text-left">
+                    <div class="w-12 h-12 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center text-2xl flex-shrink-0 border border-gold-500/40 mx-auto sm:mx-0">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider bg-gold-500/20 text-gold-300 px-2.5 py-0.5 rounded-full border border-gold-500/30">Pacote Completo para Cantores</span>
+                        <h5 class="font-cinzel text-lg sm:text-xl font-bold text-white mt-1">Leve Todos os 4 Tons Juntos</h5>
+                        <p class="text-xs sm:text-sm text-gray-300 mt-0.5">Original + 1 Tom Abaixo + 2 Tons Abaixo + 1 Tom Acima no mesmo pedido.</p>
+                    </div>
+                </div>
+                <div class="text-center sm:text-right flex-shrink-0 w-full sm:w-auto">
+                    <div class="text-2xl font-black text-gold-400 font-cinzel">R$ 19,90</div>
+                    <a href="https://pay.kiwify.com.br/rItelcl" target="_blank" rel="noopener" class="mt-2 block sm:inline-block w-full sm:w-auto bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm transition uppercase tracking-wider shadow-md">
+                        Comprar Combo 4 em 1
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- How It Works Section (Reduces anxiety for 45+ audience) -->
+    <section id="como-funciona" class="py-12 sm:py-16 max-w-4xl mx-auto px-4">
+        <div class="text-center mb-10">
+            <span class="text-gold-400 font-cinzel text-xs sm:text-sm uppercase tracking-widest font-bold">Simples e Seguro</span>
+            <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white mt-1">Como Funciona Após a Compra?</h3>
+            <p class="text-gray-400 text-sm mt-2 max-w-md mx-auto">Você não precisa ser especialista em tecnologia para usar os playbacks.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+            <div class="bg-dark-900 border border-dark-700 rounded-xl p-5 text-center">
+                <div class="w-12 h-12 rounded-full bg-gold-500/10 border border-gold-500/40 text-gold-400 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                    1
+                </div>
+                <h4 class="font-cinzel font-bold text-base text-white">Pagamento Rápido no Pix</h4>
+                <p class="text-xs text-gray-300 mt-2 leading-relaxed">Você escolhe o tom desejado e faz o Pix seguro de R$ 9,90 pela Kiwify em segundos.</p>
+            </div>
+
+            <div class="bg-dark-900 border border-dark-700 rounded-xl p-5 text-center">
+                <div class="w-12 h-12 rounded-full bg-gold-500/10 border border-gold-500/40 text-gold-400 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                    2
+                </div>
+                <h4 class="font-cinzel font-bold text-base text-white">Chega na Hora no E-mail</h4>
+                <p class="text-xs text-gray-300 mt-2 leading-relaxed">Assim que o Pix é confirmado, você recebe o link de download direto no seu e-mail cadastrado.</p>
+            </div>
+
+            <div class="bg-dark-900 border border-dark-700 rounded-xl p-5 text-center">
+                <div class="w-12 h-12 rounded-full bg-gold-500/10 border border-gold-500/40 text-gold-400 flex items-center justify-center text-lg font-bold mx-auto mb-3">
+                    3
+                </div>
+                <h4 class="font-cinzel font-bold text-base text-white">Toca no Som da Igreja</h4>
+                <p class="text-xs text-gray-300 mt-2 leading-relaxed">Você pode tocar pelo Bluetooth do celular, plugar na mesa de som ou passar para um pendrive.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Official E-book Section (Real Product on Kiwify) -->
+    <section id="ebook" class="py-12 bg-dark-900 border-t border-dark-700">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-dark-950 border border-dark-700 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center gap-6 sm:gap-8 shadow-xl">
+                <div class="w-full md:w-48 h-56 rounded-xl bg-dark-800 border border-dark-600 overflow-hidden flex-shrink-0 shadow-lg relative">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=400&q=80" alt="Ebook Hinos" class="w-full h-full object-cover">
+                    <span class="absolute top-2 left-2 bg-dark-950/90 text-gold-400 text-[10px] font-bold px-2.5 py-1 rounded-md border border-gold-500/30">Livro Digital (PDF)</span>
+                </div>
+                <div class="flex-1 text-center md:text-left">
+                    <span class="text-gold-400 font-cinzel text-xs uppercase tracking-widest font-bold">Acervo Histórico</span>
+                    <h4 class="font-cinzel font-bold text-xl sm:text-2xl text-white mt-1">As Histórias por Trás dos Hinos Sacros</h4>
+                    <p class="text-xs sm:text-sm text-gray-300 mt-2 leading-relaxed">
+                        Conheça o relato comovente das lutas, tragédias, orações e milagres que inspiraram os hinos mais cantados da história da igreja. Material rico e edificante para pregações, estudos bíblicos, devocionais ou leitura pessoal.
+                    </p>
+                    <div class="mt-5 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-dark-700 pt-4">
+                        <div>
+                            <span class="text-xs text-gray-400 block">Livro Digital Completo:</span>
+                            <span class="font-cinzel font-bold text-2xl text-gold-400">R$ 27,90</span>
+                        </div>
+                        <a href="https://pay.kiwify.com.br/rItelcl" target="_blank" rel="noopener" class="w-full sm:w-auto bg-dark-800 hover:bg-gold-500 hover:text-dark-950 text-gold-400 text-xs sm:text-sm font-bold px-6 py-3 rounded-xl border border-gold-500/40 transition text-center shadow-md">
+                            Adquirir Livro na Kiwify
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fraternal Guarantee & Trust -->
+    <section class="py-10 max-w-4xl mx-auto px-4 text-center">
+        <div class="inline-block p-4 rounded-2xl bg-dark-900 border border-dark-700 max-w-xl mx-auto">
+            <i class="fa-solid fa-hand-holding-heart text-gold-400 text-2xl mb-2"></i>
+            <h5 class="font-cinzel font-bold text-white text-base">Garantia Fraterna de Satisfação</h5>
+            <p class="text-xs sm:text-sm text-gray-300 mt-1 leading-relaxed">
+                Nosso compromisso é com o seu ministério e com o louvor a Deus. Se você baixar o playback e sentir que a afinação não casou perfeitamente com a sua voz, envie uma mensagem e trocaremos o arquivo ou devolveremos seu valor integralmente.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-dark-700 bg-dark-950 py-8 text-center text-xs text-gray-400">
+        <div class="max-w-4xl mx-auto px-4">
+            <h4 class="font-cinzel font-bold text-gold-400 tracking-wider text-base mb-1">MEMORIAL DA FÉ</h4>
+            <p class="text-gray-400 text-xs max-w-md mx-auto mb-4">
+                Preservando o acervo de hinos sacros e equipando os cantores da igreja com afinação e reverência.
+            </p>
+            <p class="text-gray-500 text-[11px]">© 2026 Memorial da Fé • Ecos da Fé. Todos os direitos reservados. Processado com segurança via Kiwify.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Audio Script with Real Demo Playback -->
+    <script>
+        const audioPlayer = document.getElementById('demo-audio-player');
+        const playBtn = document.getElementById('play-btn');
+        const playIcon = document.getElementById('play-icon');
+        const playerStatus = document.getElementById('player-status');
+        let currentToneKey = 'original';
+
+        const toneFiles = {
+            'original': 'demo_audio/demo_original.mp3',
+            'minus1': 'demo_audio/demo_menos_1_tom.mp3',
+            'minus2': 'demo_audio/demo_menos_2_tons.mp3',
+            'plus1': 'demo_audio/demo_mais_1_tom.mp3'
+        };
+
+        function setTone(toneKey, description, price) {
+            currentToneKey = toneKey;
+            
+            // Visual active button state
+            document.querySelectorAll('.tone-btn').forEach(b => {
+                b.classList.remove('border-2', 'border-gold-500', 'bg-dark-800');
+                b.classList.add('border', 'border-dark-700', 'bg-dark-900');
+            });
+            event.currentTarget.classList.add('border-2', 'border-gold-500', 'bg-dark-800');
+            event.currentTarget.classList.remove('border-dark-700', 'bg-dark-900');
+
+            document.getElementById('selected-key-tag').innerText = description;
+            document.getElementById('player-tone-desc').innerText = 'Reproduzindo: ' + description;
+            document.getElementById('buy-btn-text').innerText = 'Comprar no Tom Escolhido — ' + price + ' no Pix';
+
+            // Change real audio track
+            const wasPlaying = !audioPlayer.paused && audioPlayer.currentTime > 0;
+            audioPlayer.src = toneFiles[toneKey];
+            
+            if (wasPlaying) {
+                audioPlayer.play().then(() => {
+                    updatePlayerUI(true);
+                }).catch(() => {
+                    updatePlayerUI(false);
+                });
+            } else {
+                updatePlayerUI(false);
+            }
+        }
+
+        function togglePlay() {
+            if (audioPlayer.paused) {
+                audioPlayer.play().then(() => {
+                    updatePlayerUI(true);
+                }).catch(err => {
+                    console.warn("Autoplay bloqueado pelo navegador", err);
+                    playerStatus.innerText = "Toque novamente para iniciar o som";
+                });
+            } else {
+                audioPlayer.pause();
+                updatePlayerUI(false);
+            }
+        }
+
+        function updatePlayerUI(isPlaying) {
+            if (isPlaying) {
+                playIcon.classList.remove('fa-play', 'ml-1');
+                playIcon.classList.add('fa-pause');
+                playBtn.classList.add('animate-pulse');
+                playerStatus.innerText = "Tocando prévia de 30 segundos...";
+                playerStatus.classList.add('text-gold-400');
+            } else {
+                playIcon.classList.remove('fa-pause');
+                playIcon.classList.add('fa-play', 'ml-1');
+                playBtn.classList.remove('animate-pulse');
+                playerStatus.innerText = "Pausado. Clique para ouvir";
+                playerStatus.classList.remove('text-gold-400');
+            }
+        }
+
+        audioPlayer.addEventListener('ended', () => {
+            updatePlayerUI(false);
+            playerStatus.innerText = "Prévia finalizada. Clique para ouvir novamente";
+        });
+    </script>
+</body>
+</html>
