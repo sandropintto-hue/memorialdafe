@@ -1,9 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Memorial da Fé | Central de Playbacks Sacros & Recursos</title>
+    <title>Memorial da Fé | Playbacks Sacros Oficiais & Recursos para Cantores</title>
+    <meta name="description" content="Baixe playbacks sacros em estúdio nos tons confortáveis para a sua voz (WAV + MP3). Hinos históricos da dupla Angel Lee & Candace Betel sem anúncios e sem vinhetas.">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome -->
@@ -11,7 +12,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
@@ -22,7 +23,8 @@
                             400: '#ecc94b',
                             500: '#d4af37',
                             600: '#b78727',
-                            700: '#8c6517'
+                            700: '#8c6517',
+                            800: '#64470d'
                         },
                         dark: {
                             950: '#05070a',
@@ -48,7 +50,12 @@
         }
         .gold-border-glow {
             border: 1px solid rgba(212, 175, 55, 0.35);
-            box-shadow: 0 0 30px rgba(212, 175, 55, 0.1);
+            box-shadow: 0 0 35px rgba(212, 175, 55, 0.12);
+        }
+        .gold-badge {
+            background: rgba(212, 175, 55, 0.15);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            color: #f6e05e;
         }
     </style>
 </head>
@@ -61,65 +68,313 @@
 
     <!-- Header / Navbar -->
     <header class="border-b border-dark-700 bg-dark-900/90 backdrop-blur-md sticky top-0 z-50">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
             <div class="flex items-center space-x-3">
                 <div class="w-10 h-10 rounded-full border-2 border-gold-500 flex items-center justify-center bg-dark-950 shadow-inner">
                     <i class="fa-solid fa-cross text-gold-500 text-base"></i>
                 </div>
                 <div>
                     <h1 class="font-cinzel font-bold text-lg sm:text-xl tracking-wider gold-gradient-text leading-tight">MEMORIAL DA FÉ</h1>
-                    <p class="text-[11px] uppercase tracking-wider text-gray-400 font-semibold">Acervo Sacro & Playbacks Oficiais</p>
+                    <p class="text-[10px] sm:text-[11px] uppercase tracking-wider text-gray-400 font-semibold">Acervo Sacro & Ecos da Fé Cristã</p>
                 </div>
             </div>
-            <nav class="hidden sm:flex items-center space-x-6 text-sm font-semibold text-gray-300">
-                <a href="#playbacks" class="hover:text-gold-400 transition">Ouvir e Escolher Tom</a>
-                <a href="#como-funciona" class="hover:text-gold-400 transition">Como Usar</a>
-                <a href="#ebook" class="hover:text-gold-400 transition">Livro dos Hinos</a>
+            <nav class="hidden md:flex items-center space-x-6 text-sm font-semibold text-gray-300">
+                <a href="#catalogo" class="hover:text-gold-400 transition">Catálogo</a>
+                <a href="#demonstrador" class="hover:text-gold-400 transition">Testar Tons</a>
+                <a href="#vozes" class="hover:text-gold-400 transition">Angel & Candace</a>
+                <a href="#livro" class="hover:text-gold-400 transition">Livro dos Hinos</a>
+                <a href="#pix-direto" class="hover:text-gold-400 transition">Chave Pix</a>
             </nav>
-            <a href="#playbacks" class="bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-dark-950 font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shadow-lg flex items-center gap-2">
-                <i class="fa-solid fa-music"></i> <span>Escolher Tom</span>
-            </a>
+            <div class="flex items-center gap-3">
+                <a href="#pix-direto" class="hidden sm:inline-flex items-center gap-2 text-xs font-bold px-3 py-2 rounded-lg bg-dark-800 border border-gold-500/40 text-gold-400 hover:bg-gold-500/10 transition">
+                    <i class="fa-solid fa-qrcode"></i> <span>Chave Pix</span>
+                </a>
+                <a href="#catalogo" class="bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-dark-950 font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition shadow-lg flex items-center gap-2">
+                    <i class="fa-solid fa-music"></i> <span>Ver Playbacks</span>
+                </a>
+            </div>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="relative py-12 sm:py-16 overflow-hidden">
+    <section class="relative py-14 sm:py-20 overflow-hidden">
         <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/10 border border-gold-500/40 text-gold-400 text-xs sm:text-sm font-semibold mb-5">
-                <i class="fa-solid fa-headphones"></i> Arquivo de Áudio Completo (WAV Estúdio + MP3 para Celular)
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full gold-badge text-xs sm:text-sm font-semibold mb-6">
+                <i class="fa-solid fa-headphones text-gold-400"></i> Áudio Master de Estúdio: WAV 24-bit + MP3 320kbps
             </div>
-            <h2 class="font-cinzel text-3xl sm:text-5xl font-bold tracking-tight text-white mb-5 leading-tight">
+            <h2 class="font-cinzel text-3xl sm:text-5xl font-bold tracking-tight text-white mb-6 leading-tight">
                 Cante na sua Igreja no <span class="gold-gradient-text">Tom Confortável</span> da Sua Voz
             </h2>
             <p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto mb-8 font-normal leading-relaxed">
-                Chega de cantar hinos em tons que forçam e machucam a garganta, ou de passar aperto no culto com anúncios do YouTube tocando na caixa de som. Baixe o instrumental puro de estúdio no tom exato da sua afinação.
+                Chega de forçar a garganta em tons agudos demais ou de passar vergonha no culto com anúncios do YouTube tocando na caixa de som. Baixe o instrumental puro de estúdio no tom exato da sua afinação.
             </p>
-            <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-gray-300">
-                <div class="flex items-center gap-2 bg-dark-800/80 px-4 py-2 rounded-full border border-dark-700">
-                    <i class="fa-solid fa-circle-check text-green-400 text-base"></i> Volume Forte e Nítido
+            <div class="flex flex-wrap items-center justify-center gap-3 text-xs sm:text-sm text-gray-300 mb-8">
+                <div class="flex items-center gap-2 bg-dark-800/90 px-4 py-2 rounded-full border border-dark-700">
+                    <i class="fa-solid fa-circle-check text-green-400"></i> Volume Forte e Equalizado
                 </div>
-                <div class="flex items-center gap-2 bg-dark-800/80 px-4 py-2 rounded-full border border-dark-700">
-                    <i class="fa-solid fa-sliders text-gold-400 text-base"></i> Tons para Homens e Mulheres
+                <div class="flex items-center gap-2 bg-dark-800/90 px-4 py-2 rounded-full border border-dark-700">
+                    <i class="fa-solid fa-sliders text-gold-400"></i> Tons para Homens e Mulheres
                 </div>
-                <div class="flex items-center gap-2 bg-dark-800/80 px-4 py-2 rounded-full border border-dark-700">
-                    <i class="fa-solid fa-bolt text-yellow-400 text-base"></i> Liberação Imediata no Pix
+                <div class="flex items-center gap-2 bg-dark-800/90 px-4 py-2 rounded-full border border-dark-700">
+                    <i class="fa-solid fa-bolt text-yellow-400"></i> Envio Imediato no Pix
                 </div>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#catalogo" class="w-full sm:w-auto bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-dark-950 font-bold px-8 py-3.5 rounded-xl text-sm transition shadow-xl uppercase tracking-wider flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-list-ul"></i> Explorar Catálogo de Hinos
+                </a>
+                <a href="#demonstrador" class="w-full sm:w-auto bg-dark-800 hover:bg-dark-700 text-white font-bold px-6 py-3.5 rounded-xl text-sm border border-dark-600 transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-circle-play text-gold-400"></i> Ouvir Teste de Tons
+                </a>
             </div>
         </div>
     </section>
 
+    <!-- Catalog Section (Acervo de Playbacks Mais Pedidos) -->
+    <section id="catalogo" class="py-14 sm:py-18 bg-dark-900 border-t border-dark-700">
+        <div class="max-w-6xl mx-auto px-4">
+            
+            <div class="text-center mb-12">
+                <span class="text-gold-400 font-cinzel text-xs sm:text-sm uppercase tracking-widest font-bold">Acervo Musical Sagrado</span>
+                <h3 class="font-cinzel text-2xl sm:text-4xl font-bold text-white mt-2">Hinos Mais Pedidos para Cultos e Vigílias</h3>
+                <p class="text-gray-300 text-sm sm:text-base mt-2 max-w-xl mx-auto">
+                    Instrumentais orquestrados com arranjos solenes de época. Cada hino inclui arquivos em alta definição nos formatos WAV e MP3.
+                </p>
+            </div>
+
+            <!-- Grid de Hinos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- 1. Lindas Moradas -->
+                <div class="bg-dark-950 border border-dark-700 hover:border-gold-500/60 rounded-2xl p-5 flex flex-col justify-between transition shadow-xl group">
+                    <div>
+                        <div class="relative rounded-xl overflow-hidden mb-4 bg-dark-800 aspect-video flex items-center justify-center border border-dark-700">
+                            <img src="capas/caminho_solitario.jpg" alt="Lindas Moradas" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 opacity-90">
+                            <span class="absolute top-2 left-2 bg-red-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow">#1 Mais Pedido</span>
+                            <span class="absolute bottom-2 right-2 bg-dark-950/80 text-gold-400 text-[10px] font-bold px-2 py-0.5 rounded border border-gold-500/30">Harpa Cristã</span>
+                        </div>
+                        <h4 class="font-cinzel font-bold text-lg text-white group-hover:text-gold-400 transition">Lindas Moradas</h4>
+                        <p class="text-xs text-gray-400 mt-1 line-clamp-2">O grande hino da esperança celestial. Arranjo solene com violões clássicos e harmonia de época.</p>
+                        <div class="mt-3 flex items-center gap-2 text-[11px] text-gray-300">
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700"><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 5m 12s</span>
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700">WAV + MP3</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dark-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase text-gray-400 block">Individual:</span>
+                            <span class="font-cinzel font-black text-xl text-gold-400">R$ 9,90</span>
+                        </div>
+                        <a href="https://wa.me/55?text=Ol%C3%A1!+Gostaria+do+playback+de+Lindas+Moradas" target="_blank" rel="noopener" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-3 py-2 rounded-xl text-xs transition flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> <span>Pedir no Pix</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 2. Jesus Nazareno -->
+                <div class="bg-dark-950 border-2 border-gold-500/50 rounded-2xl p-5 flex flex-col justify-between shadow-2xl group relative">
+                    <span class="absolute -top-3 right-4 bg-gold-500 text-dark-950 text-[10px] font-black px-3 py-0.5 rounded-full uppercase tracking-wider shadow">Demonstrador</span>
+                    <div>
+                        <div class="relative rounded-xl overflow-hidden mb-4 bg-dark-800 aspect-video flex items-center justify-center border border-dark-700">
+                            <img src="capas/obrigado_meu_jesus.jpg" alt="Jesus Nazareno" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 opacity-90">
+                            <span class="absolute top-2 left-2 bg-gold-500/90 text-dark-950 text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow">Dupla Clássica</span>
+                        </div>
+                        <h4 class="font-cinzel font-bold text-lg text-white group-hover:text-gold-400 transition">Jesus Nazareno</h4>
+                        <p class="text-xs text-gray-400 mt-1 line-clamp-2">A comovente narrativa do Mestre da Galileia. O hino de maior comoção espiritual no canal.</p>
+                        <div class="mt-3 flex items-center gap-2 text-[11px] text-gray-300">
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700"><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 6m 25s</span>
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700">4 Tons</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dark-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase text-gray-400 block">Individual:</span>
+                            <span class="font-cinzel font-black text-xl text-gold-400">R$ 9,90</span>
+                        </div>
+                        <a href="#demonstrador" class="bg-dark-800 hover:bg-gold-500 hover:text-dark-950 text-gold-400 font-bold px-3 py-2 rounded-xl text-xs border border-gold-500/40 transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-volume-high text-xs"></i> <span>Ouvir Tons</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3. Jesus Mandou Pregar -->
+                <div class="bg-dark-950 border border-dark-700 hover:border-gold-500/60 rounded-2xl p-5 flex flex-col justify-between transition shadow-xl group">
+                    <div>
+                        <div class="relative rounded-xl overflow-hidden mb-4 bg-dark-800 aspect-video flex items-center justify-center border border-dark-700">
+                            <img src="capas/jesus_mandou_pregar.jpg" alt="Jesus Mandou Pregar" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute top-2 left-2 bg-blue-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow">Evangelismo</span>
+                        </div>
+                        <h4 class="font-cinzel font-bold text-lg text-white group-hover:text-gold-400 transition">Jesus Mandou Pregar</h4>
+                        <p class="text-xs text-gray-400 mt-1 line-clamp-2">Hino dinâmico, forte e vibrante para abertura de cultos de missões e evangelização ao ar livre.</p>
+                        <div class="mt-3 flex items-center gap-2 text-[11px] text-gray-300">
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700"><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 4m 40s</span>
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700">WAV + MP3</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dark-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase text-gray-400 block">Individual:</span>
+                            <span class="font-cinzel font-black text-xl text-gold-400">R$ 9,90</span>
+                        </div>
+                        <a href="https://wa.me/55?text=Ol%C3%A1!+Gostaria+do+playback+de+Jesus+Mandou+Pregar" target="_blank" rel="noopener" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-3 py-2 rounded-xl text-xs transition flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> <span>Pedir no Pix</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. Jerusalém de Deus -->
+                <div class="bg-dark-950 border border-dark-700 hover:border-gold-500/60 rounded-2xl p-5 flex flex-col justify-between transition shadow-xl group">
+                    <div>
+                        <div class="relative rounded-xl overflow-hidden mb-4 bg-dark-800 aspect-video flex items-center justify-center border border-dark-700">
+                            <img src="capas/jerusalem_de_deus.jpg" alt="Jerusalém de Deus" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute top-2 left-2 bg-purple-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow">Solene</span>
+                        </div>
+                        <h4 class="font-cinzel font-bold text-lg text-white group-hover:text-gold-400 transition">Jerusalém de Deus</h4>
+                        <p class="text-xs text-gray-400 mt-1 line-clamp-2">Arranjo celestial sobre a Cidade Santa. Instrumentação rica em cordas e harmonia edificante.</p>
+                        <div class="mt-3 flex items-center gap-2 text-[11px] text-gray-300">
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700"><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 5m 18s</span>
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700">WAV + MP3</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dark-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase text-gray-400 block">Individual:</span>
+                            <span class="font-cinzel font-black text-xl text-gold-400">R$ 9,90</span>
+                        </div>
+                        <a href="https://wa.me/55?text=Ol%C3%A1!+Gostaria+do+playback+de+Jerusal%C3%A9m+de+Deus" target="_blank" rel="noopener" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-3 py-2 rounded-xl text-xs transition flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> <span>Pedir no Pix</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 5. A Capa de Bartimeu -->
+                <div class="bg-dark-950 border border-dark-700 hover:border-gold-500/60 rounded-2xl p-5 flex flex-col justify-between transition shadow-xl group">
+                    <div>
+                        <div class="relative rounded-xl overflow-hidden mb-4 bg-dark-800 aspect-video flex items-center justify-center border border-dark-700">
+                            <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=400&q=80" alt="A Capa de Bartimeu" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 opacity-80">
+                            <span class="absolute top-2 left-2 bg-amber-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow">Milagre</span>
+                        </div>
+                        <h4 class="font-cinzel font-bold text-lg text-white group-hover:text-gold-400 transition">A Capa de Bartimeu</h4>
+                        <p class="text-xs text-gray-400 mt-1 line-clamp-2">O grito pelo Filho de Davi na beira do caminho de Jericó. Melodia envolvente e cheia de unção.</p>
+                        <div class="mt-3 flex items-center gap-2 text-[11px] text-gray-300">
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700"><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 5m 05s</span>
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700">WAV + MP3</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dark-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase text-gray-400 block">Individual:</span>
+                            <span class="font-cinzel font-black text-xl text-gold-400">R$ 9,90</span>
+                        </div>
+                        <a href="https://wa.me/55?text=Ol%C3%A1!+Gostaria+do+playback+de+A+Capa+de+Bartimeu" target="_blank" rel="noopener" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-3 py-2 rounded-xl text-xs transition flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> <span>Pedir no Pix</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 6. Não Chores Por Mim -->
+                <div class="bg-dark-950 border border-dark-700 hover:border-gold-500/60 rounded-2xl p-5 flex flex-col justify-between transition shadow-xl group">
+                    <div>
+                        <div class="relative rounded-xl overflow-hidden mb-4 bg-dark-800 aspect-video flex items-center justify-center border border-dark-700">
+                            <img src="https://images.unsplash.com/photo-1543791187-df796fa11835?auto=format&fit=crop&w=400&q=80" alt="Não Chores Por Mim" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 opacity-80">
+                            <span class="absolute top-2 left-2 bg-rose-700 text-white text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow">Consolação</span>
+                        </div>
+                        <h4 class="font-cinzel font-bold text-lg text-white group-hover:text-gold-400 transition">Não Chores Por Mim</h4>
+                        <p class="text-xs text-gray-400 mt-1 line-clamp-2">Mensagem de conforto e esperança para momentos difíceis e cultos fúnebres solenes.</p>
+                        <div class="mt-3 flex items-center gap-2 text-[11px] text-gray-300">
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700"><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 4m 55s</span>
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700">WAV + MP3</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dark-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase text-gray-400 block">Individual:</span>
+                            <span class="font-cinzel font-black text-xl text-gold-400">R$ 9,90</span>
+                        </div>
+                        <a href="https://wa.me/55?text=Ol%C3%A1!+Gostaria+do+playback+de+N%C3%A3o+Chores+Por+Mim" target="_blank" rel="noopener" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-3 py-2 rounded-xl text-xs transition flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> <span>Pedir no Pix</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 7. Deus de Visões -->
+                <div class="bg-dark-950 border border-dark-700 hover:border-gold-500/60 rounded-2xl p-5 flex flex-col justify-between transition shadow-xl group">
+                    <div>
+                        <div class="relative rounded-xl overflow-hidden mb-4 bg-dark-800 aspect-video flex items-center justify-center border border-dark-700">
+                            <img src="https://images.unsplash.com/photo-1519817650390-64a93db51149?auto=format&fit=crop&w=400&q=80" alt="Deus de Visões" class="w-full h-full object-cover group-hover:scale-105 transition duration-300 opacity-80">
+                            <span class="absolute top-2 left-2 bg-emerald-700 text-white text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow">Profético</span>
+                        </div>
+                        <h4 class="font-cinzel font-bold text-lg text-white group-hover:text-gold-400 transition">Deus de Visões</h4>
+                        <p class="text-xs text-gray-400 mt-1 line-clamp-2">Hino clássico das vigílias pentecostais e círculos de oração do interior do Brasil.</p>
+                        <div class="mt-3 flex items-center gap-2 text-[11px] text-gray-300">
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700"><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 5m 40s</span>
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700">WAV + MP3</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dark-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase text-gray-400 block">Individual:</span>
+                            <span class="font-cinzel font-black text-xl text-gold-400">R$ 9,90</span>
+                        </div>
+                        <a href="https://wa.me/55?text=Ol%C3%A1!+Gostaria+do+playback+de+Deus+de+Vis%C3%B5es" target="_blank" rel="noopener" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-3 py-2 rounded-xl text-xs transition flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> <span>Pedir no Pix</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 8. Obrigado Meu Jesus -->
+                <div class="bg-dark-950 border border-dark-700 hover:border-gold-500/60 rounded-2xl p-5 flex flex-col justify-between transition shadow-xl group">
+                    <div>
+                        <div class="relative rounded-xl overflow-hidden mb-4 bg-dark-800 aspect-video flex items-center justify-center border border-dark-700">
+                            <img src="capas/obrigado_meu_jesus.jpg" alt="Obrigado Meu Jesus" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute top-2 left-2 bg-gold-600 text-dark-950 text-[10px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider shadow">Lançamento</span>
+                        </div>
+                        <h4 class="font-cinzel font-bold text-lg text-white group-hover:text-gold-400 transition">Obrigado Meu Jesus</h4>
+                        <p class="text-xs text-gray-400 mt-1 line-clamp-2">Ação de graças solene. Arranjo com violão acústico e dueto harmônico de grande suavidade.</p>
+                        <div class="mt-3 flex items-center gap-2 text-[11px] text-gray-300">
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700"><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 5m 20s</span>
+                            <span class="bg-dark-800 px-2 py-1 rounded border border-dark-700">WAV + MP3</span>
+                        </div>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dark-800 flex items-center justify-between">
+                        <div>
+                            <span class="text-[10px] uppercase text-gray-400 block">Individual:</span>
+                            <span class="font-cinzel font-black text-xl text-gold-400">R$ 9,90</span>
+                        </div>
+                        <a href="https://wa.me/55?text=Ol%C3%A1!+Gostaria+do+playback+de+Obrigado+Meu+Jesus" target="_blank" rel="noopener" class="bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-3 py-2 rounded-xl text-xs transition flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> <span>Pedir no Pix</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Rodapé do Catálogo com Callout de Pedidos Especiais -->
+            <div class="mt-10 bg-dark-950 border border-dark-700 rounded-2xl p-6 text-center max-w-3xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-center sm:text-left">
+                    <h5 class="font-cinzel font-bold text-white text-base">Não encontrou o hino que precisa?</h5>
+                    <p class="text-xs text-gray-300 mt-1">Nossa equipe grava e prepara novos instrumentais sob encomenda no tom exato da sua voz.</p>
+                </div>
+                <a href="https://wa.me/55?text=Ol%C3%A1!+Gostaria+de+encomendar+o+playback+de+um+hino+espec%C3%ADfico" target="_blank" rel="noopener" class="bg-dark-800 hover:bg-gold-500 hover:text-dark-950 text-gold-400 font-bold px-5 py-3 rounded-xl text-xs border border-gold-500/40 transition whitespace-nowrap shadow">
+                    <i class="fa-brands fa-whatsapp mr-1.5"></i> Fazer Encomenda
+                </a>
+            </div>
+
+        </div>
+    </section>
+
     <!-- Interactive Audio & Pitch Selector Section -->
-    <section id="playbacks" class="py-10 sm:py-14 bg-dark-900 border-y border-dark-700">
+    <section id="demonstrador" class="py-14 sm:py-20 bg-dark-950 border-t border-dark-700">
         <div class="max-w-4xl mx-auto px-4">
             
-            <div class="text-center mb-8">
-                <span class="text-gold-400 font-cinzel text-xs sm:text-sm uppercase tracking-widest font-bold">Demonstrador de Áudio</span>
-                <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white mt-1">Ouça e Escolha a Altura Ideal</h3>
+            <div class="text-center mb-10">
+                <span class="text-gold-400 font-cinzel text-xs sm:text-sm uppercase tracking-widest font-bold">Demonstrador Interativo de Afinação</span>
+                <h3 class="font-cinzel text-2xl sm:text-4xl font-bold text-white mt-1">Ouça e Escolha a Altura da Sua Voz</h3>
                 <p class="text-gray-300 text-sm sm:text-base mt-2 max-w-lg mx-auto">Aperte o botão de Play e alterne entre os botões para ouvir a prévia real em cada altura de voz.</p>
             </div>
 
             <!-- Main Product Card -->
-            <div class="bg-dark-950 rounded-2xl gold-border-glow p-5 sm:p-8 max-w-2xl mx-auto relative overflow-hidden shadow-2xl">
+            <div class="bg-dark-900 rounded-2xl gold-border-glow p-5 sm:p-8 max-w-2xl mx-auto relative overflow-hidden shadow-2xl">
                 
                 <!-- Digital Delivery Notice -->
                 <div class="bg-emerald-950/60 border border-emerald-500/40 rounded-xl p-3 mb-6 text-center">
@@ -131,7 +386,7 @@
 
                 <div class="flex flex-col sm:flex-row items-center gap-5 border-b border-dark-700 pb-6 mb-6">
                     <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-xl bg-dark-800 border-2 border-gold-500/50 overflow-hidden flex-shrink-0 relative group shadow-lg">
-                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=300&q=80" alt="Capa Jesus Nazareno" class="w-full h-full object-cover opacity-80">
+                        <img src="capas/obrigado_meu_jesus.jpg" alt="Capa Jesus Nazareno" class="w-full h-full object-cover opacity-90">
                         <div class="absolute inset-0 bg-dark-950/40 flex items-center justify-center">
                             <i class="fa-solid fa-cross text-gold-400 text-2xl"></i>
                         </div>
@@ -143,7 +398,7 @@
                         <div class="flex items-center justify-center sm:justify-start gap-3 mt-2 text-xs text-gray-400 font-medium">
                             <span><i class="fa-solid fa-clock text-gold-500 mr-1"></i> 6m 25s</span>
                             <span>•</span>
-                            <span><i class="fa-solid fa-file-audio text-gold-500 mr-1"></i> WAV + MP3 320kbps</span>
+                            <span><i class="fa-solid fa-file-audio text-gold-500 mr-1"></i> WAV 24-bit + MP3 320kbps</span>
                         </div>
                     </div>
                 </div>
@@ -156,7 +411,7 @@
                     </label>
 
                     <div class="grid grid-cols-2 gap-2.5">
-                        <button type="button" onclick="setTone('minus2', '2 Tons Abaixo (Barítono / Voz Masculina Grave)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-900 hover:border-gold-500/70 transition">
+                        <button type="button" onclick="setTone('minus2', '2 Tons Abaixo (Barítono / Voz Masculina Grave)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-950 hover:border-gold-500/70 transition">
                             <div class="text-sm font-bold text-white flex items-center justify-between">
                                 <span>- 2 Tons</span>
                                 <i class="fa-solid fa-mars text-blue-400 text-base"></i>
@@ -164,7 +419,7 @@
                             <p class="text-xs text-gray-400 mt-1 font-medium">Homens / Voz Grave</p>
                         </button>
 
-                        <button type="button" onclick="setTone('minus1', '1 Tom Abaixo (Tenor / Voz Média)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-900 hover:border-gold-500/70 transition">
+                        <button type="button" onclick="setTone('minus1', '1 Tom Abaixo (Tenor / Voz Média)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-950 hover:border-gold-500/70 transition">
                             <div class="text-sm font-bold text-white flex items-center justify-between">
                                 <span>- 1 Tom</span>
                                 <i class="fa-solid fa-user text-purple-400 text-base"></i>
@@ -180,7 +435,7 @@
                             <p class="text-xs text-gray-300 mt-1 font-medium">Soprano / Agudo</p>
                         </button>
 
-                        <button type="button" onclick="setTone('plus1', '1 Tom Acima (Soprano Muito Alto)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-900 hover:border-gold-500/70 transition">
+                        <button type="button" onclick="setTone('plus1', '1 Tom Acima (Soprano Muito Alto)', 'R$ 9,90')" class="tone-btn text-left p-3.5 rounded-xl border border-dark-700 bg-dark-950 hover:border-gold-500/70 transition">
                             <div class="text-sm font-bold text-white flex items-center justify-between">
                                 <span>+ 1 Tom</span>
                                 <i class="fa-solid fa-bolt text-yellow-400 text-base"></i>
@@ -191,7 +446,7 @@
                 </div>
 
                 <!-- Real Audio Player Bar -->
-                <div class="bg-dark-900 rounded-xl p-4 border border-dark-700 mb-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="bg-dark-950 rounded-xl p-4 border border-dark-700 mb-6 flex flex-col sm:flex-row items-center justify-between gap-4">
                     <div class="flex items-center gap-3.5 w-full sm:w-auto">
                         <button id="play-btn" type="button" onclick="togglePlay()" class="w-14 h-14 rounded-full bg-gold-500 hover:bg-gold-400 text-dark-950 flex items-center justify-center text-xl font-bold transition shadow-lg flex-shrink-0 cursor-pointer">
                             <i id="play-icon" class="fa-solid fa-play ml-1"></i>
@@ -203,7 +458,7 @@
                         </div>
                     </div>
                     <div class="text-right w-full sm:w-auto flex sm:flex-col items-center sm:items-end justify-between border-t sm:border-t-0 pt-2 sm:pt-0 border-dark-700">
-                        <span class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Valor Acessível:</span>
+                        <span class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Valor Unitário:</span>
                         <div class="text-2xl sm:text-3xl font-black text-white font-cinzel text-gold-400">
                             R$ 9,90
                         </div>
@@ -219,9 +474,11 @@
                         <i class="fa-solid fa-lock text-sm"></i>
                         <span id="buy-btn-text">Comprar no Tom Escolhido — R$ 9,90 no Pix</span>
                     </a>
-                    <p class="text-xs text-center text-gray-400 leading-normal">
-                        <i class="fa-solid fa-shield-halved text-green-400 mr-1"></i> Pagamento Seguro processado via Kiwify no Pix ou Cartão. Arquivos liberados na mesma hora no seu e-mail.
-                    </p>
+                    <div class="flex items-center justify-center gap-4 text-xs text-gray-400 pt-1">
+                        <span><i class="fa-solid fa-shield-halved text-green-400 mr-1"></i> Pagamento Seguro</span>
+                        <span>•</span>
+                        <span><i class="fa-solid fa-bolt text-yellow-400 mr-1"></i> Liberação no E-mail</span>
+                    </div>
                 </div>
             </div>
 
@@ -248,62 +505,126 @@
         </div>
     </section>
 
-    <!-- How It Works Section (Reduces anxiety for 45+ audience) -->
-    <section id="como-funciona" class="py-12 sm:py-16 max-w-4xl mx-auto px-4">
-        <div class="text-center mb-10">
-            <span class="text-gold-400 font-cinzel text-xs sm:text-sm uppercase tracking-widest font-bold">Simples e Seguro</span>
-            <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white mt-1">Como Funciona Após a Compra?</h3>
-            <p class="text-gray-400 text-sm mt-2 max-w-md mx-auto">Você não precisa ser especialista em tecnologia para usar os playbacks.</p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            <div class="bg-dark-900 border border-dark-700 rounded-xl p-5 text-center">
-                <div class="w-12 h-12 rounded-full bg-gold-500/10 border border-gold-500/40 text-gold-400 flex items-center justify-center text-lg font-bold mx-auto mb-3">
-                    1
+    <!-- Singers & Ministry Section (Angel Lee & Candace Betel) -->
+    <section id="vozes" class="py-14 sm:py-20 bg-dark-900 border-t border-dark-700">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="bg-dark-950 border border-dark-700 rounded-3xl p-6 sm:p-10 flex flex-col md:flex-row items-center gap-8 shadow-2xl relative overflow-hidden">
+                <div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-gold-500/5 blur-3xl pointer-events-none"></div>
+                
+                <div class="w-full md:w-80 flex-shrink-0 text-center">
+                    <div class="relative mx-auto w-60 h-64 sm:w-72 sm:h-76 rounded-2xl overflow-hidden border-2 border-gold-500/60 shadow-2xl group">
+                        <img src="dupla_angel_candace_web.jpg" alt="Dupla Angel Lee e Candace Betel" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-0 right-0 text-center font-cinzel font-bold text-xs uppercase tracking-wider text-gold-400">
+                            Ecos da Fé Cristã
+                        </span>
+                    </div>
                 </div>
-                <h4 class="font-cinzel font-bold text-base text-white">Pagamento Rápido no Pix</h4>
-                <p class="text-xs text-gray-300 mt-2 leading-relaxed">Você escolhe o tom desejado e faz o Pix seguro de R$ 9,90 pela Kiwify em segundos.</p>
-            </div>
 
-            <div class="bg-dark-900 border border-dark-700 rounded-xl p-5 text-center">
-                <div class="w-12 h-12 rounded-full bg-gold-500/10 border border-gold-500/40 text-gold-400 flex items-center justify-center text-lg font-bold mx-auto mb-3">
-                    2
+                <div class="flex-1 text-center md:text-left">
+                    <span class="text-gold-400 font-cinzel text-xs uppercase tracking-widest font-bold">Vozes Oficiais</span>
+                    <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white mt-1">Angel Lee & Candace Betel</h3>
+                    <p class="text-sm text-gray-300 mt-3 leading-relaxed">
+                        Nascidas para resgatar a solene reverência dos hinos que marcaram gerações nas décadas de 1960 e 1970, Angel Lee e Candace Betel dedicam seu ministério à restauração dos louvores da Harpa Cristã e dos grandes clássicos evangélicos.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6 text-left">
+                        <div class="bg-dark-900 p-4 rounded-xl border border-dark-700">
+                            <h5 class="font-cinzel font-bold text-gold-400 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-microphone-lines"></i> Angel Lee
+                            </h5>
+                            <p class="text-xs text-gray-400 mt-1">Voz firme, profunda e solene. Traz o peso espiritual e a dramaticidade dos hinos da cruz e do arrependimento.</p>
+                        </div>
+                        <div class="bg-dark-900 p-4 rounded-xl border border-dark-700">
+                            <h5 class="font-cinzel font-bold text-gold-400 text-sm flex items-center gap-2">
+                                <i class="fa-solid fa-music"></i> Candace Betel
+                            </h5>
+                            <p class="text-xs text-gray-400 mt-1">Timbre brilhante, doce e celestial. Responsável pelas harmonias angelicais dos duetos clássicos de época.</p>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-dark-800 flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs text-gray-400">
+                        <span><i class="fa-solid fa-church text-gold-500 mr-1.5"></i> Foco em Ministérios e Igrejas</span>
+                        <span>•</span>
+                        <span><i class="fa-solid fa-compact-disc text-gold-500 mr-1.5"></i> Arranjos Históricos Vintage</span>
+                    </div>
                 </div>
-                <h4 class="font-cinzel font-bold text-base text-white">Chega na Hora no E-mail</h4>
-                <p class="text-xs text-gray-300 mt-2 leading-relaxed">Assim que o Pix é confirmado, você recebe o link de download direto no seu e-mail cadastrado.</p>
-            </div>
-
-            <div class="bg-dark-900 border border-dark-700 rounded-xl p-5 text-center">
-                <div class="w-12 h-12 rounded-full bg-gold-500/10 border border-gold-500/40 text-gold-400 flex items-center justify-center text-lg font-bold mx-auto mb-3">
-                    3
-                </div>
-                <h4 class="font-cinzel font-bold text-base text-white">Toca no Som da Igreja</h4>
-                <p class="text-xs text-gray-300 mt-2 leading-relaxed">Você pode tocar pelo Bluetooth do celular, plugar na mesa de som ou passar para um pendrive.</p>
             </div>
         </div>
     </section>
 
+    <!-- Direct Pix Payment Section (Fast & Simple for 50+ Audience) -->
+    <section id="pix-direto" class="py-14 sm:py-20 bg-dark-950 border-t border-dark-700">
+        <div class="max-w-3xl mx-auto px-4">
+            
+            <div class="text-center mb-10">
+                <span class="text-gold-400 font-cinzel text-xs sm:text-sm uppercase tracking-widest font-bold">Sem Formulários Complicados</span>
+                <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white mt-1">Pagamento Direto via Chave Pix</h3>
+                <p class="text-gray-300 text-sm mt-2 max-w-md mx-auto">Se preferir não usar cartão ou cadastro, faça o Pix direto e receba os arquivos no seu WhatsApp em minutos.</p>
+            </div>
+
+            <div class="bg-dark-900 border-2 border-gold-500/60 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                
+                <div class="text-center mb-6">
+                    <span class="text-xs text-gray-400 uppercase tracking-wider font-semibold block mb-1">Chave Pix Oficial (E-mail):</span>
+                    <div class="inline-flex items-center gap-3 bg-dark-950 px-5 py-3 rounded-2xl border border-gold-500/40 shadow-inner">
+                        <i class="fa-brands fa-pix text-emerald-400 text-xl"></i>
+                        <span id="pix-key-text" class="font-mono font-bold text-base sm:text-lg text-white select-all">contato@memorialdafe.com.br</span>
+                        <button type="button" onclick="copyPixKey()" class="bg-gold-500 hover:bg-gold-400 text-dark-950 px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1">
+                            <i class="fa-solid fa-copy"></i> <span id="copy-btn-label">Copiar</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3 Steps -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-dark-700 text-center">
+                    <div class="p-3">
+                        <div class="w-8 h-8 rounded-full bg-gold-500/20 text-gold-400 font-bold flex items-center justify-center mx-auto mb-2 text-sm border border-gold-500/30">1</div>
+                        <h6 class="font-cinzel font-bold text-white text-xs">Faça o Pix</h6>
+                        <p class="text-[11px] text-gray-400 mt-1">Envie <strong>R$ 9,90</strong> por hino (ou <strong>R$ 19,90</strong> pelo combo de 4 tons).</p>
+                    </div>
+                    <div class="p-3">
+                        <div class="w-8 h-8 rounded-full bg-gold-500/20 text-gold-400 font-bold flex items-center justify-center mx-auto mb-2 text-sm border border-gold-500/30">2</div>
+                        <h6 class="font-cinzel font-bold text-white text-xs">Mande o Comprovante</h6>
+                        <p class="text-[11px] text-gray-400 mt-1">Avise no WhatsApp com o nome do hino e se prefere tom masculino ou feminino.</p>
+                    </div>
+                    <div class="p-3">
+                        <div class="w-8 h-8 rounded-full bg-gold-500/20 text-gold-400 font-bold flex items-center justify-center mx-auto mb-2 text-sm border border-gold-500/30">3</div>
+                        <h6 class="font-cinzel font-bold text-white text-xs">Receba no Zap</h6>
+                        <p class="text-[11px] text-gray-400 mt-1">Você recebe os arquivos de áudio WAV e MP3 liberados imediatamente.</p>
+                    </div>
+                </div>
+
+                <div class="mt-6 text-center">
+                    <a href="https://wa.me/55?text=Ol%C3%A1!+Acabei+de+fazer+o+Pix+para+o+playback+de+" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-600 to-green-600 hover:from-emerald-500 hover:to-green-500 text-white font-bold py-3.5 px-6 rounded-xl text-sm transition shadow-lg">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Enviar Comprovante no WhatsApp
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
     <!-- Official E-book Section (Real Product on Kiwify) -->
-    <section id="ebook" class="py-12 bg-dark-900 border-t border-dark-700">
+    <section id="livro" class="py-14 sm:py-20 bg-dark-900 border-t border-dark-700">
         <div class="max-w-4xl mx-auto px-4">
-            <div class="bg-dark-950 border border-dark-700 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row items-center gap-6 sm:gap-8 shadow-xl">
-                <div class="w-full md:w-48 h-56 rounded-xl bg-dark-800 border border-dark-600 overflow-hidden flex-shrink-0 shadow-lg relative">
-                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=400&q=80" alt="Ebook Hinos" class="w-full h-full object-cover">
+            <div class="bg-dark-950 border border-dark-700 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-center gap-6 sm:gap-8 shadow-2xl">
+                <div class="w-full md:w-52 h-64 rounded-2xl bg-dark-800 border-2 border-gold-500/40 overflow-hidden flex-shrink-0 shadow-lg relative">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=500&q=80" alt="Ebook Hinos" class="w-full h-full object-cover">
                     <span class="absolute top-2 left-2 bg-dark-950/90 text-gold-400 text-[10px] font-bold px-2.5 py-1 rounded-md border border-gold-500/30">Livro Digital (PDF)</span>
                 </div>
                 <div class="flex-1 text-center md:text-left">
-                    <span class="text-gold-400 font-cinzel text-xs uppercase tracking-widest font-bold">Acervo Histórico</span>
-                    <h4 class="font-cinzel font-bold text-xl sm:text-2xl text-white mt-1">As Histórias por Trás dos Hinos Sacros</h4>
+                    <span class="text-gold-400 font-cinzel text-xs uppercase tracking-widest font-bold">Acervo Histórico & Devocional</span>
+                    <h4 class="font-cinzel font-bold text-xl sm:text-2xl text-white mt-1">A História Secreta dos Grandes Hinos</h4>
                     <p class="text-xs sm:text-sm text-gray-300 mt-2 leading-relaxed">
-                        Conheça o relato comovente das lutas, tragédias, orações e milagres que inspiraram os hinos mais cantados da história da igreja. Material rico e edificante para pregações, estudos bíblicos, devocionais ou leitura pessoal.
+                        Conheça o relato comovente das lutas, tragédias, orações no leito e milagres que inspiraram os hinos mais cantados da história da igreja. Um material rico e edificante para pregações, estudos bíblicos, devocionais ou leitura pessoal.
                     </p>
-                    <div class="mt-5 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-dark-700 pt-4">
+                    <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-dark-700 pt-4">
                         <div>
-                            <span class="text-xs text-gray-400 block">Livro Digital Completo:</span>
+                            <span class="text-xs text-gray-400 block">Livro Digital Completo (PDF):</span>
                             <span class="font-cinzel font-bold text-2xl text-gold-400">R$ 27,90</span>
                         </div>
-                        <a href="https://pay.kiwify.com.br/rItelcl" target="_blank" rel="noopener" class="w-full sm:w-auto bg-dark-800 hover:bg-gold-500 hover:text-dark-950 text-gold-400 text-xs sm:text-sm font-bold px-6 py-3 rounded-xl border border-gold-500/40 transition text-center shadow-md">
-                            Adquirir Livro na Kiwify
+                        <a href="https://pay.kiwify.com.br/rItelcl" target="_blank" rel="noopener" class="w-full sm:w-auto bg-gold-500 hover:bg-gold-400 text-dark-950 text-xs sm:text-sm font-bold px-6 py-3.5 rounded-xl transition text-center shadow-lg uppercase tracking-wider flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-book-open"></i> Adquirir Livro na Kiwify
                         </a>
                     </div>
                 </div>
@@ -312,28 +633,46 @@
     </section>
 
     <!-- Fraternal Guarantee & Trust -->
-    <section class="py-10 max-w-4xl mx-auto px-4 text-center">
-        <div class="inline-block p-4 rounded-2xl bg-dark-900 border border-dark-700 max-w-xl mx-auto">
-            <i class="fa-solid fa-hand-holding-heart text-gold-400 text-2xl mb-2"></i>
-            <h5 class="font-cinzel font-bold text-white text-base">Garantia Fraterna de Satisfação</h5>
-            <p class="text-xs sm:text-sm text-gray-300 mt-1 leading-relaxed">
-                Nosso compromisso é com o seu ministério e com o louvor a Deus. Se você baixar o playback e sentir que a afinação não casou perfeitamente com a sua voz, envie uma mensagem e trocaremos o arquivo ou devolveremos seu valor integralmente.
+    <section class="py-12 max-w-4xl mx-auto px-4 text-center">
+        <div class="inline-block p-6 rounded-3xl bg-dark-900 border border-dark-700 max-w-xl mx-auto shadow-xl">
+            <i class="fa-solid fa-hand-holding-heart text-gold-400 text-3xl mb-3"></i>
+            <h5 class="font-cinzel font-bold text-white text-lg">Garantia Fraterna de Satisfação</h5>
+            <p class="text-xs sm:text-sm text-gray-300 mt-2 leading-relaxed">
+                Nosso compromisso é com o seu ministério e com o louvor a Deus. Se você baixar o playback e sentir que a afinação não casou perfeitamente com a sua voz, envie uma mensagem e trocaremos o tom do arquivo ou devolveremos seu valor integralmente.
             </p>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="border-t border-dark-700 bg-dark-950 py-8 text-center text-xs text-gray-400">
+    <footer class="border-t border-dark-700 bg-dark-950 py-10 text-center text-xs text-gray-400">
         <div class="max-w-4xl mx-auto px-4">
+            <div class="w-10 h-10 rounded-full border-2 border-gold-500 flex items-center justify-center bg-dark-900 mx-auto mb-3 shadow">
+                <i class="fa-solid fa-cross text-gold-500 text-sm"></i>
+            </div>
             <h4 class="font-cinzel font-bold text-gold-400 tracking-wider text-base mb-1">MEMORIAL DA FÉ</h4>
             <p class="text-gray-400 text-xs max-w-md mx-auto mb-4">
-                Preservando o acervo de hinos sacros e equipando os cantores da igreja com afinação e reverência.
+                Preservando o acervo de hinos sacros e equipando os cantores da igreja com afinação, nitidez e reverência.
             </p>
-            <p class="text-gray-500 text-[11px]">© 2026 Memorial da Fé • Ecos da Fé. Todos os direitos reservados. Processado com segurança via Kiwify.</p>
+            <div class="flex items-center justify-center gap-4 text-xs text-gray-400 mb-4">
+                <a href="#catalogo" class="hover:text-gold-400">Catálogo de Playbacks</a>
+                <span>•</span>
+                <a href="#vozes" class="hover:text-gold-400">Angel & Candace</a>
+                <span>•</span>
+                <a href="#pix-direto" class="hover:text-gold-400">Chave Pix</a>
+            </div>
+            <p class="text-gray-500 text-[11px]">© 2026 Memorial da Fé • Ecos da Fé Cristã. Todos os direitos reservados. E-mail de atendimento: contato@memorialdafe.com.br</p>
         </div>
     </footer>
 
-    <!-- Interactive Audio Script with Real Demo Playback -->
+    <!-- Floating WhatsApp Help Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="https://wa.me/55?text=Ol%C3%A1!+Tenho+d%C3%BAvidas+sobre+os+playbacks+do+Memorial+da+F%C3%A9" target="_blank" rel="noopener" class="bg-emerald-500 hover:bg-emerald-400 text-white font-bold p-4 rounded-full shadow-2xl flex items-center gap-2.5 transition transform hover:scale-105 group border-2 border-emerald-300/40">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+            <span class="hidden sm:inline-block text-xs uppercase tracking-wider font-extrabold pr-1">Dúvidas no WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
     <script>
         const audioPlayer = document.getElementById('demo-audio-player');
         const playBtn = document.getElementById('play-btn');
@@ -351,19 +690,17 @@
         function setTone(toneKey, description, price) {
             currentToneKey = toneKey;
             
-            // Visual active button state
             document.querySelectorAll('.tone-btn').forEach(b => {
                 b.classList.remove('border-2', 'border-gold-500', 'bg-dark-800');
-                b.classList.add('border', 'border-dark-700', 'bg-dark-900');
+                b.classList.add('border', 'border-dark-700', 'bg-dark-950');
             });
             event.currentTarget.classList.add('border-2', 'border-gold-500', 'bg-dark-800');
-            event.currentTarget.classList.remove('border-dark-700', 'bg-dark-900');
+            event.currentTarget.classList.remove('border-dark-700', 'bg-dark-950');
 
             document.getElementById('selected-key-tag').innerText = description;
             document.getElementById('player-tone-desc').innerText = 'Reproduzindo: ' + description;
             document.getElementById('buy-btn-text').innerText = 'Comprar no Tom Escolhido — ' + price + ' no Pix';
 
-            // Change real audio track
             const wasPlaying = !audioPlayer.paused && audioPlayer.currentTime > 0;
             audioPlayer.src = toneFiles[toneKey];
             
@@ -412,6 +749,15 @@
             updatePlayerUI(false);
             playerStatus.innerText = "Prévia finalizada. Clique para ouvir novamente";
         });
+
+        function copyPixKey() {
+            const key = document.getElementById('pix-key-text').innerText;
+            navigator.clipboard.writeText(key).then(() => {
+                const lbl = document.getElementById('copy-btn-label');
+                lbl.innerText = 'Copiado!';
+                setTimeout(() => { lbl.innerText = 'Copiar'; }, 2500);
+            });
+        }
     </script>
 </body>
 </html>
