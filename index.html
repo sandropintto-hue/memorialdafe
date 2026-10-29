@@ -563,14 +563,26 @@
 
             <div class="bg-dark-900 border-2 border-gold-500/60 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
                 
-                <div class="text-center mb-6">
-                    <span class="text-xs text-gray-400 uppercase tracking-wider font-semibold block mb-1">Chave Pix Oficial (E-mail):</span>
-                    <div class="inline-flex items-center gap-3 bg-dark-950 px-5 py-3 rounded-2xl border border-gold-500/40 shadow-inner">
-                        <i class="fa-brands fa-pix text-emerald-400 text-xl"></i>
-                        <span id="pix-key-text" class="font-mono font-bold text-base sm:text-lg text-white select-all">contato@memorialdafe.com.br</span>
-                        <button type="button" onclick="copyPixKey()" class="bg-gold-500 hover:bg-gold-400 text-dark-950 px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1">
-                            <i class="fa-solid fa-copy"></i> <span id="copy-btn-label">Copiar</span>
-                        </button>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6 mb-8">
+                    <!-- QR Code Card -->
+                    <div class="bg-white p-3 rounded-2xl shadow-xl border-2 border-gold-500/60 flex-shrink-0 text-center">
+                        <img src="qrcode_pix_memorial_da_fe.png" alt="QR Code Pix Memorial da Fé" class="w-36 h-36 object-contain rounded-lg">
+                        <span class="text-[10px] uppercase font-bold text-gray-800 tracking-wider block mt-1"><i class="fa-solid fa-qrcode mr-1"></i> Aponte a Câmera</span>
+                    </div>
+
+                    <!-- Pix Key & Copy -->
+                    <div class="text-center sm:text-left">
+                        <span class="text-xs text-gray-400 uppercase tracking-wider font-semibold block mb-1">Ou copie a Chave Pix Oficial (E-mail):</span>
+                        <div class="inline-flex items-center gap-3 bg-dark-950 px-4 sm:px-5 py-3 rounded-2xl border border-gold-500/40 shadow-inner">
+                            <i class="fa-brands fa-pix text-emerald-400 text-xl"></i>
+                            <span id="pix-key-text" class="font-mono font-bold text-sm sm:text-base text-white select-all">contato@memorialdafe.com.br</span>
+                            <button type="button" onclick="copyPixKey()" class="bg-gold-500 hover:bg-gold-400 text-dark-950 px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1">
+                                <i class="fa-solid fa-copy"></i> <span id="copy-btn-label">Copiar</span>
+                            </button>
+                        </div>
+                        <p class="text-[11px] text-gray-400 mt-2">
+                            <i class="fa-solid fa-shield-halved text-green-400 mr-1"></i> Liberação imediata após envio do comprovante
+                        </p>
                     </div>
                 </div>
 
